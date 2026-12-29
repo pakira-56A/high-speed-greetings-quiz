@@ -1,5 +1,5 @@
 # [**高速ご挨拶クイズ**](https://high-speed-greetings-quiz.vercel.app/)
-[![Image from Gyazo](https://i.gyazo.com/459e9a399414cd8a4e5fa2f101b6b09f.png)](https://high-speed-greetings-quiz.vercel.app/)
+[![高速ご挨拶クイズ](public/OGP.png)](https://high-speed-greetings-quiz.vercel.app/)
 - React（JavaScript）をキャッチアップし始めて３日後、４日間（20時間）で作ったミニアプリです！
 - 「**Reactのキャッチアップの為、"書く力"より先に"読み取って修正する力"をつけるため**のミニアプリ」です。    
   なので、このクイズアプリのコードは一部 V0 という AI に書かせました。  
@@ -10,9 +10,9 @@
     
 ## 当サービス概要
 - **とにかく高速でご挨拶をして、好かれてください！！**  
-  <img src="https://i.gyazo.com/f93c87e8ebf9e5fdb0110e38394d9aba.gif" alt="Image from Gyazo" height="500"/>
+  <img src="docs/images/play.gif" alt="クイズに答えて遊んでいる画面" height="500"/>
 - 遊んでいただいた皆様の感想はこちら → [#高速ご挨拶クイズ](https://x.com/search?q=%23高速ご挨拶クイズ&src=recent_search_click&f=live)  
-  <img src="https://gyazo.com/c02a5eabaf5791b331600f1c6ba07635.gif" alt="Image from Gyazo" width="500"/>
+  <img src="docs/images/finish.gif" alt="全問正解して、結果とXのシェアボタンが出るまでの画面" width="500"/>
 
 |       | 技術スタック                         |
 |---------|------------------------------|
