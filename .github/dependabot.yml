@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # 脆弱性の修正だけを、1本の PR にまとめて出す
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: monthly
+    # 定期の版上げ PR は出さない（0 にしても脆弱性の修正 PR は出る）
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
