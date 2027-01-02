@@ -14,6 +14,8 @@
 - 遊んでいただいた皆様の感想はこちら → [#高速ご挨拶クイズ](https://x.com/search?q=%23高速ご挨拶クイズ&src=recent_search_click&f=live)  
   <img src="docs/images/finish.gif" alt="全問正解して、結果とXのシェアボタンが出るまでの画面" width="500"/>
 
+![高速ご挨拶クイズの技術構成図](docs/images/architecture.png)
+
 |       | 技術スタック                         |
 |---------|------------------------------|
 | 技術    | React、CSS    |
